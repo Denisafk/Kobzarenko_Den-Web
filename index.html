@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Компонування</title>
+    <link rel="stylesheet" href="lab7-8style.css">
+</head>
+<body>
+
+<h1>Тортики & Тістечка</h1>
+<input type="radio" name="category" id="all" checked>
+<input type="radio" name="category" id="cakes">
+<input type="radio" name="category" id="pastry">
+<input type="radio" name="category" id="baking">
+<div class="wrapper">
+
+    <main class="gallery">
+
+        <div class="card baking">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdYjqCJCGGPAo-ogHfEUhdZY4t7avrNK76UwS1EMnruw&s=10" alt="Кекс">
+
+            <div class="recipe">
+                <h2>Горіхово-морквяний кекс</h2>
+                <p class="calories">320 кКал</p>
+                <p>200 г цукру</p>
+                <p>160 мл олії</p>
+                <p>3 яйця</p>
+
+                <hr>
+
+                <p>
+                    Масло змішати з цукром.
+                    Додати яйця та йогурт.
+                    Випікати 40 хвилин.
+                </p>
+            </div>
+        </div>
+
+        <div class="card cakes">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn2UxLbvgADyV5kYrTW29ssyEv2Km1H86D5ay1TCssJg&s=10" alt="Торт">
+
+            <div class="recipe">
+                <h2>Полуничний торт</h2>
+                <p class="calories">450 кКал</p>
+
+                <p>Яйця – 6 шт</p>
+                <p>Цукор – 180 г</p>
+                <p>Борошно – 180 г</p>
+
+                <hr>
+
+                <p>
+                    Розрізати бісквіт на коржі
+                    та промазати кремом.
+                </p>
+            </div>
+        </div>
+
+        <div class="card cakes">
+            <img src="https://cdn.lifehacker.ru/wp-content/uploads/2021/02/shutterstock_1667283727_1612432902-scaled.jpg" alt="Чізкейк">
+
+            <div class="recipe">
+                <h2>Чізкейк</h2>
+                <p class="calories">500 кКал</p>
+                <p>300 г печива</p>
+                <p>600 г крем-сиру</p>
+
+                <hr>
+
+                <p>
+                    Підготувати основу та випікати
+                    приблизно 1 годину.
+                </p>
+            </div>
+        </div>
+        <div class="card baking">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRp-n6fxNIjxPA4OKE-uL7GVr6p4Jm0Wepr9rcb-xo9sg&s=10" alt="Пиріжки">
+
+            <div class="recipe">
+                <h2>Пиріжки з яблуками</h2>
+                <p class="calories">250 кКал</p>
+                <p>Яйця - 3 шт</p>
+                <p>Цукор – 180 г</p>
+                <p>Борошно – 180 г</p>
+                <p>Яблука – 200 г</p>
+                <hr>
+
+                <p>
+                  Замісити тісто, сформувати пиріжки з
+                  доданими яблуками та випікати           
+                </p>
+            </div>
+        </div>
+        <div class="card pastry">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiaIT1vB-fEZxKQRBjWgcHWglXG_mz-beAUf1DFpFXbA&s=10" alt="Еклери">
+
+            <div class="recipe">
+                <h2>Еклери</h2>
+                <p class="calories">300 кКал</p>
+                <p>Яйця – 6 шт</p>
+                <p>Цукор – 180 г</p>
+                <p>Крем – 200 г</p>
+
+                <hr>
+
+                <p>
+                    Приготувати тісто, сформувати еклери
+                    та випікати. Після охолодження
+                    наповнити кремом.
+                </p>
+            </div>
+        </div>
+
+    </main>
+
+    <aside class="filters">
+
+        <p>Калорії у порції</p>
+<input type="range" min="200" max="500" value="350" class="slider">
+
+<p>200 - 500 кКал</p>
+
+<label for="all">Усі</label>
+
+<label for="cakes">Торти</label>
+
+<label for="pastry">Тістечка</label>
+
+<label for="baking">Випічка</label>
+
+
+    </aside>
+
+</div>
+
+<footer>
+    <p>Контакти: recipes@gmail.com</p>
+</footer>
+
+</body>
